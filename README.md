@@ -91,3 +91,9 @@ The styles in [`registry.config.patch`](interface/bossbar/registry.config.patch)
 Each design uses a 320-pixel-wide canvas, a 0.06-second smoothing time constant and a fading damage trail. The fill, trail and Ixodoom's shell skip three transparent columns at either end of the source artwork.
 
 Read `track` as four horizontal positions in artwork pixels: the left edge, two inner stops and the right edge. Where an ornament has openings, `fillUnderOverlay` keeps the halves joined beneath it until health reaches zero. Only the outer edges retreat. If you move the stops, check the result at 1% health as well as at full strength.
+
+## Licence
+
+The source code and configuration files of **Fleurs Vanilla Boss Health Bar** are free software. You may redistribute and modify them under the terms of the [GNU General Public License](LICENSE) as published by the Free Software Foundation, either version 3 of the License or, at your option, any later version (`GPL-3.0-or-later`).
+
+This licence covers only the code and configuration. It grants no rights to the artwork by **yLinKis** or to screenshots. To reuse or redistribute those images, obtain separate permission from the respective rights holders.
