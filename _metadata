@@ -3,7 +3,7 @@
   "friendlyName": "Fleurs Vanilla Boss Health Bar",
   "author": "fleurs",
   "version": "0.21.0",
-  "description": "Ten animated health bars for the great foes of Starbound. Bone cracks, runes flare and shells splinter as the battle turns. Each boss keeps its original cues for showing and hiding the bar. Requires Fleurs Boss Health Bar Framework 0.31.0 or later.",
+  "description": "Requires Asterbound 0.1.6.2 or later and Fleurs Boss Health Bar Framework 0.31.0 or later. Ten animated bars for the great foes of Starbound. Bone cracks, runes flare and shells splinter as the battle turns. All artwork by yLinKis.\nProject: https://github.com/ErodeesFleurs/Asterbound\nLatest release: https://github.com/ErodeesFleurs/Asterbound/releases/latest",
   "requires": ["base", "asterbound_base", "fleurs_boss_health_bar_framework"],
   "priority": 10
 }

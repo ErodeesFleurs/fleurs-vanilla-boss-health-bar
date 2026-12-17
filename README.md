@@ -8,11 +8,15 @@ A hairline crack runs through the Bone Dragon's skull. A warning lamp quickens i
 
 ![Erchius Horror with its crystalline eye and violet health bar](docs/erchius-horror.png)
 
+## Acknowledgements
+
+**yLinKis** drew all the artwork for these ten designs. Our heartfelt thanks for giving each foe a character of its own, down to the last crack in the bone and the faintest flicker of a lamp.
+
 ## Installation
 
 Version **0.21.0** requires both:
 
-- **Asterbound 0.1.6.2** or later
+- **[Asterbound](https://github.com/ErodeesFleurs/Asterbound) 0.1.6.2** or later. The original Starbound client alone cannot run this mod. [Download the latest Asterbound release](https://github.com/ErodeesFleurs/Asterbound/releases/latest).
 - **Fleurs Boss Health Bar Framework 0.31.0** or later (`fleurs_boss_health_bar_framework`)
 
 Place both mod folders or their `.pak` files in the Asterbound `mods` directory. Update the pair together, then restart the game completely. On Linux, an unpacked installation normally looks like this:
