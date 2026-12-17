@@ -1,0 +1,219 @@
+{
+  "styles": {
+    "fleurs:vanilla": {
+      "barWidth": 320,
+      "screenMargin": 16,
+      "anchor": "Bottom",
+      "fillMode": "outer",
+      "fillSourceInset": 3,
+      "showSubtitle": false,
+      "fillSmoothing": 0.06,
+      "damageTrail": true,
+      "presentation": "/scripts/fleurs/vanilla_boss_healthbar/presentation.lua",
+      "nameHeight": 14,
+      "nameStyle": {
+        "fontSize": 12,
+        "color": "#f4f6fb",
+        "backDirectives": "border=2;000;000"
+      }
+    },
+    "fleurs:erchius": {
+      "extends": "fleurs:vanilla",
+      "vanillaBoss": "erchius",
+      "barHeight": 46,
+      "track": [3, 147, 173, 317],
+      "fillUnderOverlay": true,
+      "images": {
+        "background": "/interface/bossbar/styles/erchius/background.png",
+        "fill": "/interface/bossbar/styles/erchius/fill.png",
+        "overlay": "/interface/bossbar/styles/erchius/overlay.png"
+      }
+    },
+    "fleurs:ixodoom": {
+      "extends": "fleurs:vanilla",
+      "vanillaBoss": "ixodoom",
+      "barHeight": 52,
+      "track": [4, 143, 177, 316],
+      "fillUnderOverlay": true,
+      "images": {
+        "background": "/interface/bossbar/styles/ixodoom/background.png",
+        "fill": "/interface/bossbar/styles/ixodoom/fill.png",
+        "overlay": "/interface/bossbar/styles/ixodoom/overlay.png"
+      }
+    },
+    "fleurs:nox": {
+      "extends": "fleurs:vanilla",
+      "vanillaBoss": "nox",
+      "barHeight": 58,
+      "track": [3, 160, 160, 317],
+      "images": {
+        "background": "/interface/bossbar/styles/nox/background.png",
+        "fill": "/interface/bossbar/styles/nox/fill.png",
+        "overlay": "/interface/bossbar/styles/nox/overlay.png"
+      }
+    },
+    "fleurs:kluex": {
+      "extends": "fleurs:vanilla",
+      "vanillaBoss": "kluex",
+      "barHeight": 56,
+      "track": [3, 147, 173, 317],
+      "fillUnderOverlay": true,
+      "images": {
+        "background": "/interface/bossbar/styles/kluex/background.png",
+        "fill": "/interface/bossbar/styles/kluex/fill_phase1.png",
+        "overlay": "/interface/bossbar/styles/kluex/overlay_phase1.png"
+      },
+      "phases": [
+        {"belowOrEqual": 0.5, "images": {
+          "fill": "/interface/bossbar/styles/kluex/fill_phase2.png",
+          "overlay": "/interface/bossbar/styles/kluex/overlay_phase2.png"
+        }}
+      ]
+    },
+    "fleurs:apeboss": {
+      "extends": "fleurs:vanilla",
+      "vanillaBoss": "apeboss",
+      "barHeight": 59,
+      "track": [8, 111, 209, 312],
+      "images": {
+        "background": "/interface/bossbar/styles/apeboss/background.png",
+        "fill": "/interface/bossbar/styles/apeboss/fill.png",
+        "overlay": "/interface/bossbar/styles/apeboss/overlay_phase1.png"
+      }
+    },
+    "fleurs:dragonboss": {
+      "extends": "fleurs:vanilla",
+      "vanillaBoss": "dragonboss",
+      "barHeight": 64,
+      "track": [3, 141, 179, 317],
+      "fillUnderOverlay": true,
+      "images": {
+        "background": "/interface/bossbar/styles/dragonboss/background.png",
+        "fill": "/interface/bossbar/styles/dragonboss/fill.png",
+        "overlay": "/interface/bossbar/styles/dragonboss/overlay_stage1.png"
+      },
+      "phases": [
+        {"belowOrEqual": 0.3333333333333333, "images": {"overlay": "/interface/bossbar/styles/dragonboss/overlay_stage3.png"}},
+        {"belowOrEqual": 0.6666666666666666, "images": {"overlay": "/interface/bossbar/styles/dragonboss/overlay_stage2.png"}}
+      ]
+    },
+    "fleurs:ruin": {
+      "extends": "fleurs:vanilla",
+      "vanillaBoss": "ruin",
+      "barHeight": 64,
+      "track": [3, 135, 186, 317],
+      "fillUnderOverlay": true,
+      "images": {
+        "background": "/interface/bossbar/styles/ruin/background.png",
+        "fill": "/interface/bossbar/styles/ruin/fill.png",
+        "overlay": "/interface/bossbar/styles/ruin/overlay.png"
+      }
+    },
+    "fleurs:dreadwing": {
+      "extends": "fleurs:vanilla",
+      "vanillaBoss": "dreadwing",
+      "barHeight": 59,
+      "track": [8, 133, 187, 312],
+      "fillUnderOverlay": true,
+      "images": {
+        "background": "/interface/bossbar/styles/dreadwing/background.png",
+        "fill": "/interface/bossbar/styles/dreadwing/fill.png",
+        "overlay": "/interface/bossbar/styles/dreadwing/overlay.png"
+      }
+    },
+    "fleurs:shockhopper": {
+      "extends": "fleurs:vanilla",
+      "vanillaBoss": "shockhopper",
+      "barHeight": 59,
+      "track": [8, 160, 160, 312],
+      "images": {
+        "background": "/interface/bossbar/styles/shockhopper/background.png",
+        "fill": "/interface/bossbar/styles/shockhopper/fill.png",
+        "overlay": "/interface/bossbar/styles/shockhopper/overlay.png"
+      }
+    },
+    "fleurs:swansong": {
+      "extends": "fleurs:vanilla",
+      "vanillaBoss": "swansong",
+      "barHeight": 64,
+      "track": [7, 148, 172, 313],
+      "fillUnderOverlay": true,
+      "images": {
+        "background": "/interface/bossbar/styles/swansong/background.png",
+        "fill": "/interface/bossbar/styles/swansong/fill.png",
+        "overlay": "/interface/bossbar/styles/swansong/overlay_phase1.png"
+      },
+      "phases": [
+        {"belowOrEqual": 0.5, "images": {"overlay": "/interface/bossbar/styles/swansong/overlay_phase2.png"}}
+      ]
+    }
+  },
+  "bosses": {
+    "vanilla:crystalboss": {
+      "monsterType": "crystalboss",
+      "style": "fleurs:erchius",
+      "priority": 10,
+      "activation": "native"
+    },
+    "vanilla:spiderboss": {
+      "monsterType": "spiderboss",
+      "style": "fleurs:ixodoom",
+      "priority": 10,
+      "activation": "native"
+    },
+    "vanilla:cultistboss": {
+      "monsterType": "cultistboss",
+      "style": "fleurs:nox",
+      "priority": 10,
+      "activation": "native"
+    },
+    "vanilla:kluexboss": {
+      "monsterType": "kluexboss",
+      "style": "fleurs:kluex",
+      "priority": 10,
+      "activation": "native"
+    },
+    "vanilla:kluexbossstatue": {
+      "monsterType": "kluexbossstatue",
+      "style": "fleurs:kluex",
+      "priority": 10,
+      "activation": "native"
+    },
+    "vanilla:apeboss": {
+      "monsterType": "apeboss",
+      "style": "fleurs:apeboss",
+      "priority": 10,
+      "activation": "native"
+    },
+    "vanilla:dragonboss": {
+      "monsterType": "dragonboss",
+      "style": "fleurs:dragonboss",
+      "priority": 10,
+      "activation": "native"
+    },
+    "vanilla:eyeboss": {
+      "monsterType": "eyeboss",
+      "style": "fleurs:ruin",
+      "priority": 10,
+      "activation": "native"
+    },
+    "vanilla:penguinUfo": {
+      "monsterType": "penguinUfo",
+      "style": "fleurs:dreadwing",
+      "priority": 10,
+      "activation": "native"
+    },
+    "vanilla:robotboss": {
+      "monsterType": "robotboss",
+      "style": "fleurs:shockhopper",
+      "priority": 10,
+      "activation": "native"
+    },
+    "vanilla:swansong": {
+      "monsterType": "swansong",
+      "style": "fleurs:swansong",
+      "priority": 10,
+      "activation": "native"
+    }
+  }
+}
