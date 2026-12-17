@@ -1,5 +1,7 @@
 # Fleurs Vanilla Boss Health Bar
 
+[Subscribe to Fleurs Vanilla Boss Health Bar on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3857535700)
+
 *Dum spiro, spero.* — While I breathe, I hope.
 
 A hairline crack runs through the Bone Dragon's skull. A warning lamp quickens in Dreadwing's cockpit. Beneath the Heart of Ruin, the last quarter of the bar beats like a pulse.
@@ -17,9 +19,11 @@ A hairline crack runs through the Bone Dragon's skull. A warning lamp quickens i
 Version **0.21.0** requires both:
 
 - **[Asterbound](https://github.com/ErodeesFleurs/Asterbound) 0.1.6.2** or later. The original Starbound client alone cannot run this mod. [Download the latest Asterbound release](https://github.com/ErodeesFleurs/Asterbound/releases/latest).
-- **Fleurs Boss Health Bar Framework 0.31.0** or later (`fleurs_boss_health_bar_framework`)
+- **[Fleurs Boss Health Bar Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3857535571) 0.31.0** or later (`fleurs_boss_health_bar_framework`)
 
-Place both mod folders or their `.pak` files in the Asterbound `mods` directory. Update the pair together, then restart the game completely. On Linux, an unpacked installation normally looks like this:
+**Steam Workshop:** Subscribe to both the framework and the vanilla bars, then restart Asterbound.
+
+**Manual installation:** Place both mod folders or their `.pak` files in the Asterbound `mods` directory. Update the pair together, then restart the game completely. On Linux, an unpacked installation normally looks like this:
 
 ```text
 ~/.local/share/asterbound/mods/
